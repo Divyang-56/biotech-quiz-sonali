@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "section": "A - Biotech Additives & Enzymes",
+    "question": "Which of the following is a biotechnologically produced bacteriocin used as a natural food preservative, particularly in cheese and canned foods?",
+    "options": ["Nisin", "Aspartame", "Citric acid", "Monosodium glutamate"],
+    "answer": "Nisin",
+    "explanation": "Nisin is a polycyclic antibacterial peptide produced by Lactococcus lactis, widely used as a natural preservative (E234)."
+  },
+  {
+    "id": 2,
+    "section": "A - Biotech Additives & Enzymes",
+    "question": "The biotechnological production of which pigment involves the fungus Monascus purpureus?",
+    "options": ["Beta-carotene", "Lycopene", "Monascus red pigment", "Chlorophyll"],
+    "answer": "Monascus red pigment",
+    "explanation": "Monascus purpureus is a traditional fungus used to produce natural red and yellow food colorants (Monascus pigments)."
+  },
+  {
+    "id": 3,
+    "section": "A - Biotech Additives & Enzymes",
+    "question": "Which biotechnological process is primarily used for the commercial production of Vanillin (a major flavour compound)?",
+    "options": ["Extraction from vanilla beans", "Microbial biotransformation of ferulic acid", "Chemical synthesis from guaiacol", "Distillation of wood pulp"],
+    "answer": "Microbial biotransformation of ferulic acid",
+    "explanation": "While extracted from beans or chemically synthesized, biotechnological 'natural' vanillin is produced by microbial biotransformation of ferulic acid (from rice bran or corn) using fungi or bacteria."
+  },
+  {
+    "id": 4,
+    "section": "A - Biotech Additives & Enzymes",
+    "question": "Recombinant DNA technology is most famously used to produce which enzyme for cheese manufacturing, replacing animal rennet?",
+    "options": ["Chymosin (Rennet)", "Papain", "Bromelain", "Pepsin"],
+    "answer": "Chymosin (Rennet)",
+    "explanation": "Fermentation-produced chymosin (FPC) is the first recombinant DNA food ingredient approved for use, produced by genetically modified yeast or fungi."
+  },
+  {
+    "id": 5,
+    "section": "A - Biotech Additives & Enzymes",
+    "question": "What is the primary advantage of using immobilized enzymes in the food processing industry?",
+    "options": ["They are cheaper to buy", "They can be reused multiple times and easily separated from the product", "They work only at high temperatures", "They permanently alter the food structure"],
+    "answer": "They can be reused multiple times and easily separated from the product",
+    "explanation": "Immobilization fixes enzymes to a solid support, allowing continuous processing and reuse, which lowers costs."
+  },
+  {
+    "id": 6,
+    "section": "A - Biotech Additives & Enzymes",
+    "question": "High Fructose Corn Syrup (HFCS) is produced from corn starch using which two key immobilized enzymes?",
+    "options": ["Amylase and Protease", "Alpha-amylase and Glucoamylase (followed by Glucose isomerase)", "Lipase and Pectinase", "Cellulase and Hemicellulase"],
+    "answer": "Alpha-amylase and Glucoamylase (followed by Glucose isomerase)",
+    "explanation": "Starch is broken down by amylases into glucose, which is then converted to fructose by immobilized glucose isomerase."
+  },
+  {
+    "id": 7,
+    "section": "A - Biotech Additives & Enzymes",
+    "question": "Which enzyme is used in the baking industry to improve dough handling, increase loaf volume, and replace chemical emulsifiers?",
+    "options": ["Amylase", "Lipase", "Xylanase", "Protease"],
+    "answer": "Lipase",
+    "explanation": "Lipases (and xylanases) are used in baking to improve dough stability, crumb structure, and loaf volume, acting as dough conditioners."
+  },
+  {
+    "id": 8,
+    "section": "B - Biomass & SCP",
+    "question": "Single Cell Protein (SCP) refers to:",
+    "options": ["Protein extracted from single-celled plants", "Edible protein extracted from microorganisms (algae, yeast, fungi, bacteria)", "Protein from a single animal source", "Synthetic protein made in a lab"],
+    "answer": "Edible protein extracted from microorganisms (algae, yeast, fungi, bacteria)",
+    "explanation": "SCP is dried cells of microorganisms used as a protein supplement in human food or animal feed."
+  },
+  {
+    "id": 9,
+    "section": "B - Biomass & SCP",
+    "question": "The microorganism Spirulina, widely used as a dietary supplement due to its high protein and nutrient content, is a type of:",
+    "options": ["Yeast", "Bacteria", "Cyanobacteria (Blue-green algae)", "Fungus"],
+    "answer": "Cyanobacteria (Blue-green algae)",
+    "explanation": "Spirulina is a biomass of cyanobacteria (blue-green algae) that is highly rich in protein, vitamins, and minerals."
+  },
+  {
+    "id": 10,
+    "section": "B - Biomass & SCP",
+    "question": "Which of the following industrial wastes is most commonly used as a substrate for biomass production (e.g., for yeast or fungi)?",
+    "options": ["Molasses and Whey", "Plastic waste", "Heavy metals", "Radioactive waste"],
+    "answer": "Molasses and Whey",
+    "explanation": "Molasses (from sugar industry) and whey (from dairy industry) are rich in sugars and are excellent, cheap substrates for microbial biomass production."
+  },
+  {
+    "id": 11,
+    "section": "B - Biomass & SCP",
+    "question": "When using industrial waste for biomass production, what is a major limiting factor or challenge?",
+    "options": ["High cost of waste", "Presence of inhibitory compounds or toxicants in the waste", "Low water content", "Waste is always sterile"],
+    "answer": "Presence of inhibitory compounds or toxicants in the waste",
+    "explanation": "Industrial wastes may contain heavy metals, phenolic compounds, or extreme pH, which can inhibit microbial growth and require pre-treatment."
+  },
+  {
+    "id": 12,
+    "section": "C - Food Safety & Contaminants",
+    "question": "Aflatoxins are primarily produced by which species of fungi?",
+    "options": ["Aspergillus flavus and Aspergillus parasiticus", "Penicillium notatum", "Saccharomyces cerevisiae", "Clostridium botulinum"],
+    "answer": "Aspergillus flavus and Aspergillus parasiticus",
+    "explanation": "Aflatoxins are toxic carcinogens produced by Aspergillus flavus and A. parasiticus, commonly found in peanuts, tree nuts, and corn."
+  },
+  {
+    "id": 13,
+    "section": "C - Food Safety & Contaminants",
+    "question": "Which type of aflatoxin is the most toxic and is classified as a Group 1 human carcinogen by IARC?",
+    "options": ["Aflatoxin B1", "Aflatoxin B2", "Aflatoxin G1", "Aflatoxin M1"],
+    "answer": "Aflatoxin B1",
+    "explanation": "Aflatoxin B1 (AFB1) is the most potent naturally occurring carcinogen known, targeting the liver."
+  },
+  {
+    "id": 14,
+    "section": "C - Food Safety & Contaminants",
+    "question": "Aflatoxin M1 is commonly found in milk and dairy products. How does it enter the milk?",
+    "options": ["Through contaminated water", "Through ingestion of Aflatoxin B1 by dairy cattle and its subsequent metabolism", "By direct fungal growth in milk", "Through packaging material"],
+    "answer": "Through ingestion of Aflatoxin B1 by dairy cattle and its subsequent metabolism",
+    "explanation": "When cows eat feed contaminated with Aflatoxin B1, it is metabolized in the liver and excreted as Aflatoxin M1 in their milk."
+  },
+  {
+    "id": 15,
+    "section": "C - Food Safety & Contaminants",
+    "question": "Food intoxication is caused by:",
+    "options": ["Ingestion of live pathogenic bacteria", "Ingestion of pre-formed toxins produced by microorganisms in the food", "Ingestion of viruses", "Ingestion of parasites"],
+    "answer": "Ingestion of pre-formed toxins produced by microorganisms in the food",
+    "explanation": "Intoxication occurs when a person consumes a toxin that has already been produced by microbes in the food (e.g., Botulism toxin, Staphylococcus enterotoxin)."
+  },
+  {
+    "id": 16,
+    "section": "C - Food Safety & Contaminants",
+    "question": "Which of the following is an example of a Food Infection (rather than intoxication)?",
+    "options": ["Staphylococcal food poisoning", "Botulism", "Salmonellosis", "Bacillus cereus emetic syndrome"],
+    "answer": "Salmonellosis",
+    "explanation": "Salmonellosis is an infection because the live Salmonella bacteria must be ingested, survive the stomach, and multiply in the intestine to cause disease."
+  },
+  {
+    "id": 17,
+    "section": "C - Food Safety & Contaminants",
+    "question": "Clostridium botulinum causes food intoxication. What is the most common food processing failure that leads to this?",
+    "options": ["Improper acidification of high-acid foods", "Inadequate thermal processing (canning) of low-acid foods", "Over-pasteurization of milk", "Freezing vegetables for too long"],
+    "answer": "Inadequate thermal processing (canning) of low-acid foods",
+    "explanation": "C. botulinum spores survive inadequate heat processing in low-acid canned foods (pH > 4.6), germinate in anaerobic conditions, and produce lethal neurotoxins."
+  },
+  {
+    "id": 18,
+    "section": "D - Consumer Concerns & Regulations",
+    "question": "In the context of biotechnology and food safety, 'substantial equivalence' means:",
+    "options": ["The GM food must be 100% identical in DNA to the conventional food", "The GM food is considered as safe as its conventional counterpart if its composition and nutritional value are similar", "The GM food is always toxic", "The GM food requires no safety testing at all"],
+    "answer": "The GM food is considered as safe as its conventional counterpart if its composition and nutritional value are similar",
+    "explanation": "Substantial equivalence is a concept used in safety assessments; if a GM food is compositionally and nutritionally comparable to an existing safe food, it is treated similarly."
+  },
+  {
+    "id": 19,
+    "section": "D - Consumer Concerns & Regulations",
+    "question": "Which of the following is a major 'Value' concern expressed by consumers regarding GM foods, distinct from purely scientific 'Risk' concerns?",
+    "options": ["Allergenicity of the protein", "Toxicity of the novel gene", "Ethical issues related to 'playing God' or altering nature", "Gene transfer to wild species"],
+    "answer": "Ethical issues related to 'playing God' or altering nature",
+    "explanation": "While risks are objective/scientific (toxicity, allergens), values are subjective and include ethical, religious, or moral objections to genetic modification."
+  },
+  {
+    "id": 20,
+    "section": "D - Consumer Concerns & Regulations",
+    "question": "According to FSSAI regulations in India, what is the status of labeling for Genetically Modified (GM) foods?",
+    "options": ["GM foods are completely banned in India", "GM foods do not require any labeling", "Labeling is mandatory for all GM foods to ensure consumer choice", "Only GM fruits need labeling, not processed foods"],
+    "answer": "Labeling is mandatory for all GM foods to ensure consumer choice",
+    "explanation": "FSSAI mandates that all foods containing GM ingredients (above a certain threshold) must be clearly labeled with the text 'Contains Genetically Modified Organisms' to respect consumer choice."
+  },
+  {
+    "id": 21,
+    "section": "A - Biotech Additives & Enzymes",
+    "question": "The enzyme used in fruit juice processing to clarify the juice and reduce viscosity is:",
+    "options": ["Pectinase", "Protease", "Lipase", "Amylase"],
+    "answer": "Pectinase",
+    "explanation": "Pectinases break down pectin, which causes cloudiness and viscosity in fruit juices, resulting in clearer juice and higher yield."
+  },
+  {
+    "id": 22,
+    "section": "B - Biomass & SCP",
+    "question": "Which single-cell protein source is derived from a fungus and was historically used as a protein-rich animal feed (often grown on petroleum by-products or carbohydrates)?",
+    "options": ["Pruteen (from bacteria)", "Quorn (from Fusarium venenatum)", "Spirulina", "Chlorella"],
+    "answer": "Quorn (from Fusarium venenatum)",
+    "explanation": "Quorn is a mycoprotein derived from the filamentous fungus Fusarium venenatum. It is widely used as a meat substitute."
+  },
+  {
+    "id": 23,
+    "section": "C - Food Safety & Contaminants",
+    "question": "Which of the following is a common method to detoxify or reduce aflatoxins in contaminated food commodities?",
+    "options": ["Washing with cold water", "Treatment with ammonia or binding agents (like bentonite)", "Adding sugar", "Refrigeration"],
+    "answer": "Treatment with ammonia or binding agents (like bentonite)",
+    "explanation": "Aflatoxins are heat-stable and survive cooking. Detoxification methods include chemical treatments (like ammoniation) or using adsorbents (binders) in animal feed."
+  },
+  {
+    "id": 24,
+    "section": "D - Consumer Concerns & Regulations",
+    "question": "The 'Precautionary Principle' in biotechnology regulation means:",
+    "options": ["Act only when absolute proof of harm is available", "Lack of full scientific certainty shall not be used as a reason for postponing cost-effective measures to prevent environmental degradation or health risks", "GM foods should be immediately banned", "Only industry decides the safety limits"],
+    "answer": "Lack of full scientific certainty shall not be used as a reason for postponing cost-effective measures to prevent environmental degradation or health risks",
+    "explanation": "The precautionary principle is used in risk management. It implies taking protective action even if scientific evidence of harm is not yet conclusive."
+  },
+  {
+    "id": 25,
+    "section": "D - Consumer Concerns & Regulations",
+    "question": "Which organization is the primary global body that provides scientific risk assessments and standards for food safety (including biotech foods), serving as a reference for the WTO?",
+    "options": ["Codex Alimentarius Commission", "WHO only", "Greenpeace", "Monsanto"],
+    "answer": "Codex Alimentarius Commission",
+    "explanation": "Codex Alimentarius (established by FAO and WHO) sets international food standards and guidelines, including those for foods derived from modern biotechnology."
+  }
+]
